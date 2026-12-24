@@ -1,0 +1,10 @@
+KPI,Definition,Target / method,Actual,Notes
+Reach,Unique accounts reached,Set after geography and budget confirmed,,Do not invent
+Impressions,Total ad displays,Record by platform,,
+CTR,Clicks / impressions,Compare by campaign and creative,,
+CPC,Spend / clicks,Record actual platform cost,,
+Landing page sessions,Campaign-attributed sessions,Use UTMs,,
+Enquiries,"Calls, forms, WhatsApp enquiries",Deduplicate where possible,,
+Qualified leads,Enquiries matching sales criteria,Agree criteria with sales team,,
+Cost per qualified lead,Spend / qualified leads,Calculate from actual data,,
+Lead-to-sale rate,Sales / qualified leads,Requires CRM/sales confirmation,,
